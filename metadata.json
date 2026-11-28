@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Ops",
+  "description": "Enterprise supplier risk, procurement reconciliation, and inventory optimization dashboard for manufacturing operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
